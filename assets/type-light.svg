@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="348" height="36" viewBox="0 0 348 36">
+<title>Debugging in sunglasses.</title>
+<style>
+text { font: 600 18px ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; }
+@keyframes blink {0%,52%{opacity:1}53%,100%{opacity:0}}
+.caret{animation:blink 1.04s step-end infinite}
+@keyframes show0{0%,32%{opacity:1}32.0667%,100%{opacity:0}}
+@keyframes type0{0%{width:0px}9.3333%,27.2%{width:264px}32%,100%{width:0px}}
+@keyframes move0{0%{transform:translateX(0px)}9.3333%,27.2%{transform:translateX(264px)}32%,100%{transform:translateX(0px)}}
+.n0{animation:show0 15s step-end -1.6s infinite}
+#mask0 rect{animation:type0 15s steps(24,end) -1.6s infinite}
+.n0 .move{animation:move0 15s steps(24,end) -1.6s infinite}
+@keyframes show1{0%,33.32%{opacity:0}33.3333%,65.3333%{opacity:1}65.4%,100%{opacity:0}}
+@keyframes type1{0%,33.3333%{width:0px}42.6667%,60.5333%{width:209px}65.3333%,100%{width:0px}}
+@keyframes move1{0%,33.3333%{transform:translateX(0px)}42.6667%,60.5333%{transform:translateX(209px)}65.3333%,100%{transform:translateX(0px)}}
+.n1{animation:show1 15s step-end -1.6s infinite}
+#mask1 rect{animation:type1 15s steps(19,end) -1.6s infinite}
+.n1 .move{animation:move1 15s steps(19,end) -1.6s infinite}
+@keyframes show2{0%,66.6533%{opacity:0}66.6667%,98.6667%{opacity:1}98.7333%,100%{opacity:0}}
+@keyframes type2{0%,66.6667%{width:0px}76%,93.8667%{width:143px}98.6667%,100%{width:0px}}
+@keyframes move2{0%,66.6667%{transform:translateX(0px)}76%,93.8667%{transform:translateX(143px)}98.6667%,100%{transform:translateX(0px)}}
+.n2{animation:show2 15s step-end -1.6s infinite}
+#mask2 rect{animation:type2 15s steps(13,end) -1.6s infinite}
+.n2 .move{animation:move2 15s steps(13,end) -1.6s infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g class="n0" opacity="1" transform="translate(27.5 0)">
+<path d="M2 12l7 6-7 6" stroke="#0969da" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g transform="translate(19 0)"><clipPath id="mask0"><rect width="264" height="36"/></clipPath>
+<text clip-path="url(#mask0)" fill="#28384d" y="24" textLength="264" lengthAdjust="spacingAndGlyphs">Debugging in sunglasses.</text>
+<g class="move" transform="translate(264 0)"><rect class="caret" x="2" y="9" width="3" height="18" rx="1" fill="#0969da"/></g></g></g>
+<g class="n1" opacity="0" transform="translate(55 0)">
+<path d="M2 12l7 6-7 6" stroke="#0969da" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g transform="translate(19 0)"><clipPath id="mask1"><rect width="209" height="36"/></clipPath>
+<text clip-path="url(#mask1)" fill="#28384d" y="24" textLength="209" lengthAdjust="spacingAndGlyphs">Making small tools.</text>
+<g class="move" transform="translate(209 0)"><rect class="caret" x="2" y="9" width="3" height="18" rx="1" fill="#0969da"/></g></g></g>
+<g class="n2" opacity="0" transform="translate(88 0)">
+<path d="M2 12l7 6-7 6" stroke="#0969da" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g transform="translate(19 0)"><clipPath id="mask2"><rect width="143" height="36"/></clipPath>
+<text clip-path="url(#mask2)" fill="#28384d" y="24" textLength="143" lengthAdjust="spacingAndGlyphs">Exploring AI.</text>
+<g class="move" transform="translate(143 0)"><rect class="caret" x="2" y="9" width="3" height="18" rx="1" fill="#0969da"/></g></g></g>
+</svg>
